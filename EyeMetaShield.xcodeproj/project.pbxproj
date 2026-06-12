@@ -75,10 +75,10 @@
 		1BEBFAD62FDB7BF8007F9E93 = {
 			isa = PBXGroup;
 			children = (
-				1BEBFAE12FDB7BF8007F9E93 /* EyeMetaShield */,
 				1BEBFAEF2FDB7BFA007F9E93 /* EyeMetaShieldTests */,
 				1BEBFAF92FDB7BFA007F9E93 /* EyeMetaShieldUITests */,
 				1BEBFAE02FDB7BF8007F9E93 /* Products */,
+				1BEBFAE12FDB7BF8007F9E93 /* EyeMetaShield */,
 			);
 			sourceTree = "<group>";
 		};
